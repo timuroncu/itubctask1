@@ -1,0 +1,26 @@
+[
+  {
+    "blockNumber": 1,
+    "timestamp": "2025-11-28T12:23:58.020Z",
+    "prevHash": "0",
+    "data": "Genesis Block - The beginning of the chain",
+    "nonce": 0,
+    "hash": "e1daf7859bd637be82b1659b94c9d45f8381df38ae430b579e249c03eb5c4303"
+  },
+  {
+    "blockNumber": 2,
+    "timestamp": "2025-11-28T12:29:10.722Z",
+    "prevHash": "e1daf7859bd637be82b1659b94c9d45f8381df38ae430b579e249c03eb5c4303",
+    "data": "HelloWorld!",
+    "nonce": 0,
+    "hash": "e87296760f5c9ce3f3dda698e403045d88eec8d37d332bdca6b52ce95769f4ce"
+  },
+  {
+    "blockNumber": 3,
+    "timestamp": "2025-11-28T12:29:34.663Z",
+    "prevHash": "e87296760f5c9ce3f3dda698e403045d88eec8d37d332bdca6b52ce95769f4ce",
+    "data": "Iamblock3",
+    "nonce": 276,
+    "hash": "0018dfa2fcb23146b637db259ad367b9901750f654a52dc0b678388ae49f22f2"
+  }
+]

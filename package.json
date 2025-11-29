@@ -1,0 +1,30 @@
+{
+  "name": "itubctask1-blockchain",
+  "version": "1.0.0",
+  "description": "A simple educational blockchain application for learning blockchain concepts",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:inquirer": "node index-inquirer.js",
+    "demo": "node demo.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "blockchain",
+    "education",
+    "learning",
+    "crypto",
+    "console-app",
+    "proof-of-work",
+    "mining"
+  ],
+  "author": "Bootcamp Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "optionalDependencies": {
+    "inquirer": "^8.2.5"
+  }
+}
+
